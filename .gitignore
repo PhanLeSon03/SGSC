@@ -1,0 +1,11 @@
+# MATLAB cache and autosave
+*.asv
+*.m~ 
+*.mat
+*.mex*
+*.mdl.autosave
+*.slxc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
